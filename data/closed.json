@@ -2,6 +2,27 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r0qh6p1s05r0fum",
+   "company": "Commonwealth Fusion Systems",
+   "title": "Intern - Microwave Engineer - Summer 2027",
+   "first_seen": "2026-10-28",
+   "closed_on": "2026-12-01"
+  },
+  {
+   "id": "r04jzo4q0epfcb4",
+   "company": "Muon Space",
+   "title": "Environmental Test Engineering Intern (Summer 2027)",
+   "first_seen": "2026-10-03",
+   "closed_on": "2026-12-01"
+  },
+  {
+   "id": "r1qbhqsp173lxl5",
+   "company": "Rocket Lab",
+   "title": "HITL Engineering Intern Summer 2027",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-01"
+  },
+  {
    "id": "r15xe3400tr1fdy",
    "company": "Loft Orbital",
    "title": "Backend Engineering Intern: Ground Platform Control",
@@ -1043,20 +1064,6 @@
    "title": "Electrical Engineering Summer Intern",
    "first_seen": "2026-09-26",
    "closed_on": "2026-10-03"
-  },
-  {
-   "id": "r0ark85204dqv80",
-   "company": "Lightmatter",
-   "title": "Silicon, Hardware, & Photonics Engineering - Internship",
-   "first_seen": "2026-09-24",
-   "closed_on": "2026-09-30"
-  },
-  {
-   "id": "r0g9b4f70qyi4td",
-   "company": "Zipline",
-   "title": "Embedded Engineering Intern (Summer 2027)",
-   "first_seen": "2026-09-24",
-   "closed_on": "2026-09-30"
   }
  ]
 }
