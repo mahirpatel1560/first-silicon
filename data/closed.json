@@ -2,6 +2,27 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r193ox4t0u3vdmj",
+   "company": "Astranis",
+   "title": "Avionics Associate Engineer (Summer 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-02"
+  },
+  {
+   "id": "r09gw4yh1r2y42f",
+   "company": "Astranis",
+   "title": "Software Defined Radio Hardware Associate (Winter 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-02"
+  },
+  {
+   "id": "r013761w1tndp70",
+   "company": "Astera Labs",
+   "title": "Physical Design Student",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-02"
+  },
+  {
    "id": "r0qh6p1s05r0fum",
    "company": "Commonwealth Fusion Systems",
    "title": "Intern - Microwave Engineer - Summer 2027",
