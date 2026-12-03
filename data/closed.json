@@ -2,6 +2,20 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r0dsyh1z1pnk3xr",
+   "company": "Formlabs",
+   "title": "Hardware Test Engineering Intern (Winter/Spring 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-03"
+  },
+  {
+   "id": "r1l99cbk0pqepwy",
+   "company": "Zipline",
+   "title": "Embedded Software Engineering Intern (Summer 2027)",
+   "first_seen": "2026-12-02",
+   "closed_on": "2026-12-03"
+  },
+  {
    "id": "r193ox4t0u3vdmj",
    "company": "Astranis",
    "title": "Avionics Associate Engineer (Summer 2027)",
@@ -1078,13 +1092,6 @@
    "title": "Winter 2027 Intern, Controls",
    "first_seen": "2026-09-24",
    "closed_on": "2026-10-05"
-  },
-  {
-   "id": "r0xplhva0vppuk6",
-   "company": "Helion",
-   "title": "Electrical Engineering Summer Intern",
-   "first_seen": "2026-09-26",
-   "closed_on": "2026-10-03"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "last_run": "2026-12-02T09:05:11.891Z",
+  "last_run": "2026-12-03T13:26:11.713Z",
   "source": "live",
   "status": "ok",
   "boards": {
@@ -11,24 +11,24 @@
     "failed": 0,
     "failed_list": []
   },
-  "postings_seen": 17022,
-  "internships_seen": 654,
-  "hardware_internship_postings": 217,
+  "postings_seen": 17049,
+  "internships_seen": 639,
+  "hardware_internship_postings": 215,
   "counts": {
-    "roles": 207,
-    "internships": 183,
+    "roles": 205,
+    "internships": 181,
     "coops": 24,
     "fs": 4,
     "jplus": 36,
-    "unspecified": 167,
-    "citizenship_free": 79,
+    "unspecified": 165,
+    "citizenship_free": 77,
     "new_this_week": 3,
     "remote": 7,
     "companies": 35,
     "by_discipline": {
-      "test": 75,
-      "pcb": 50,
-      "embedded": 44,
+      "test": 73,
+      "pcb": 49,
+      "embedded": 43,
       "controls": 42,
       "digital": 18,
       "rf": 18,
@@ -39,15 +39,15 @@
       "process": 1
     },
     "by_term": {
-      "Summer 2027": 120,
-      "Winter 2027": 37,
-      "Spring 2027": 29,
+      "Summer 2027": 119,
+      "Winter 2027": 36,
+      "Spring 2027": 28,
       "Fall 2026": 1,
       "Fall 2027": 1,
       "Winter 2026": 1
     }
   },
-  "new_since_last_run": 4,
-  "closed_since_last_run": 3,
+  "new_since_last_run": 0,
+  "closed_since_last_run": 2,
   "carried_over_from_failed_boards": 0
 }
