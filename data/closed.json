@@ -2,6 +2,111 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r06f3rpn0ft7jq3",
+   "company": "Lightmatter",
+   "title": "Firmware Intern – Summer 2027",
+   "first_seen": "2026-11-25",
+   "closed_on": "2026-12-04"
+  },
+  {
+   "id": "r1ck0ine16wfs2e",
+   "company": "Lightmatter",
+   "title": "Silicon Validation & Test Automation, Intern Summer 2027",
+   "first_seen": "2026-11-19",
+   "closed_on": "2026-12-04"
+  },
+  {
+   "id": "r199ebvs1fv02bk",
+   "company": "Lightmatter",
+   "title": "Quality & Reliability, Intern Summer 2027",
+   "first_seen": "2026-11-13",
+   "closed_on": "2026-12-04"
+  },
+  {
+   "id": "r1lvf9ex12vrard",
+   "company": "Commonwealth Fusion Systems",
+   "title": "Intern - Controls Engineer - Summer 2027",
+   "first_seen": "2026-10-16",
+   "closed_on": "2026-12-04"
+  },
+  {
+   "id": "r0omg1n20n5q2e4",
+   "company": "Anduril Industries",
+   "title": "Winter 2027 Reliability Engineer Co-op",
+   "first_seen": "2026-10-06",
+   "closed_on": "2026-12-04"
+  },
+  {
+   "id": "r0ek4rcc0s9zx90",
+   "company": "Varda Space Industries",
+   "title": "Guidance, Navigation & Controls (GNC) Internship - Summer 2027",
+   "first_seen": "2026-10-03",
+   "closed_on": "2026-12-04"
+  },
+  {
+   "id": "r0iee2se01ifxt6",
+   "company": "Rocket Lab",
+   "title": "Test Engineering Intern - Manufacturing Spring 2027",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-04"
+  },
+  {
+   "id": "r0gwc1110c6p7rl",
+   "company": "Anduril Industries",
+   "title": "2027 Flight Software Engineer Intern",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-04"
+  },
+  {
+   "id": "r1tm8swg1wyqp5g",
+   "company": "CesiumAstro",
+   "title": "Summer 2027 - GNC Internship",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-04"
+  },
+  {
+   "id": "r00bivqi0p8mmc6",
+   "company": "Rocket Lab",
+   "title": "Flight Software Intern Summer 2027",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-04"
+  },
+  {
+   "id": "r0i95ue70m616sp",
+   "company": "CesiumAstro",
+   "title": "Summer 2027 – Test Engineering Internship",
+   "first_seen": "2026-09-25",
+   "closed_on": "2026-12-04"
+  },
+  {
+   "id": "r0e4hx1m19k8hgw",
+   "company": "Zipline",
+   "title": "Software Systems Validation Intern (Summer 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-04"
+  },
+  {
+   "id": "r122yplw15l3oos",
+   "company": "Varda Space Industries",
+   "title": "Guidance, Navigation & Controls (GNC) Internship - Spring 2027",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-04"
+  },
+  {
+   "id": "r0ydhrg00erpcoc",
+   "company": "Figure",
+   "title": "Electrical Engineering Intern [Winter 2027]",
+   "first_seen": "2026-10-07",
+   "closed_on": "2026-12-04"
+  },
+  {
+   "id": "r0sszv8e195pc5m",
+   "company": "Zoox",
+   "title": "Contract Student Worker – Firmware Engineer (FW Thermal/Body)",
+   "first_seen": "2026-11-19",
+   "closed_on": "2026-12-04"
+  },
+  {
    "id": "r0dsyh1z1pnk3xr",
    "company": "Formlabs",
    "title": "Hardware Test Engineering Intern (Winter/Spring 2027)",
