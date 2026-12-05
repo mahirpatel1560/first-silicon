@@ -2,6 +2,13 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r09i9z1211lw5lg",
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Perception, Robotics",
+   "first_seen": "2026-10-08",
+   "closed_on": "2026-12-05"
+  },
+  {
    "id": "r06f3rpn0ft7jq3",
    "company": "Lightmatter",
    "title": "Firmware Intern – Summer 2027",
@@ -1190,13 +1197,6 @@
    "title": "Electrical Engineering Intern [Fall 2026]",
    "first_seen": "2026-09-24",
    "closed_on": "2026-10-07"
-  },
-  {
-   "id": "r038jv28166llp6",
-   "company": "Kodiak Robotics",
-   "title": "Winter 2027 Intern, Controls",
-   "first_seen": "2026-09-24",
-   "closed_on": "2026-10-05"
   }
  ]
 }
