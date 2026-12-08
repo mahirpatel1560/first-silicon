@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T00:31:24.608Z",
- "count": 189,
+ "generated_at": "2026-12-08T22:24:39.809Z",
+ "count": 188,
  "jobs": [
   {
    "id": "r12lrqdu1xvu1no",
@@ -3481,46 +3481,6 @@
    ]
   },
   {
-   "id": "r07l8tps104rvu2",
-   "company": "Muon Space",
-   "company_slug": "muon-space",
-   "title": "GNC Hardware Engineering Intern (Summer 2027)",
-   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5252677007",
-   "ats": "greenhouse",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "regions": [
-    "us"
-   ],
-   "workplace": "onsite",
-   "type": "internship",
-   "terms": [
-    "Summer 2027"
-   ],
-   "year_hint": null,
-   "disciplines": [
-    "pcb",
-    "controls"
-   ],
-   "class_year": "unspecified",
-   "flags": [
-    "residency",
-    "export"
-   ],
-   "hw_score": 100,
-   "posted": "2026-09-30",
-   "updated": "2026-12-01",
-   "first_seen": "2026-09-30",
-   "last_seen": "2026-12-08",
-   "snippet": "ITAR/EAR Requirements",
-   "pay": "",
-   "also": 0,
-   "source_ids": [
-    "greenhouse:muonspace:5252677007"
-   ]
-  },
-  {
    "id": "r1j2a0gf1dlku7n",
    "company": "Muon Space",
    "company_slug": "muon-space",
@@ -6463,7 +6423,7 @@
    "flags": [],
    "hw_score": 70,
    "posted": "2026-06-22",
-   "updated": "2026-12-02",
+   "updated": "2026-12-08",
    "first_seen": "2026-09-24",
    "last_seen": "2026-12-08",
    "snippet": "",
