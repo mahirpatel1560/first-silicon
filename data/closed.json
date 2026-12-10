@@ -2,6 +2,13 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r17c4d2h1hkeab1",
+   "company": "Astranis",
+   "title": "Software Defined Radio Hardware Intern (Winter 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-10"
+  },
+  {
    "id": "r07l8tps104rvu2",
    "company": "Muon Space",
    "title": "GNC Hardware Engineering Intern (Summer 2027)",
@@ -1162,27 +1169,6 @@
    "title": "RTL Intern",
    "first_seen": "2026-09-24",
    "closed_on": "2026-10-12"
-  },
-  {
-   "id": "r0l2n0ic0oixh06",
-   "company": "Zipline",
-   "title": "Embedded Software Engineer Intern (Spring 2027)",
-   "first_seen": "2026-09-24",
-   "closed_on": "2026-10-10"
-  },
-  {
-   "id": "r1chpcmh05es7pz",
-   "company": "Astera Labs",
-   "title": "Analog Mixed-Signal Layout Intern",
-   "first_seen": "2026-09-24",
-   "closed_on": "2026-10-10"
-  },
-  {
-   "id": "r1b3lkpk02z2mgo",
-   "company": "Rocket Lab",
-   "title": "RF Test Engineer Intern",
-   "first_seen": "2026-09-24",
-   "closed_on": "2026-10-09"
   }
  ]
 }

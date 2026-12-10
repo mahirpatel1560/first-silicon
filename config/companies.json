@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_on": "2026-12-08",
+  "updated_on": "2026-12-10",
   "about": "Hardware-heavy employers and their public job-board tokens. status: ok = HTTP 200 with jobs; empty = HTTP 200 with zero jobs; not_found = HTTP 404 for every candidate token tried; unsupported_ats = the careers page uses an ATS this project does not fetch. Initial probes on 2026-09-23 used WebFetch because the build container's egress proxy blocked these API hosts; scripts/probe.mjs re-probes live from the GitHub Action.",
   "summary": {
     "companies": 160,
@@ -18,9 +18,9 @@
       "token": "spacex",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "3282",
+        "jobs_seen": "3420",
         "intern_titles_seen": 0
       }
     },
@@ -32,9 +32,9 @@
       "token": "zoox",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "245",
+        "jobs_seen": "248",
         "intern_titles_seen": 0
       }
     },
@@ -46,7 +46,7 @@
       "token": "etched",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "118",
         "intern_titles_seen": 0
@@ -60,9 +60,9 @@
       "token": "andurilindustries",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "2621",
+        "jobs_seen": "2635",
         "intern_titles_seen": 10
       }
     },
@@ -74,9 +74,9 @@
       "token": "waymo",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "353",
+        "jobs_seen": "330",
         "intern_titles_seen": 25
       }
     },
@@ -88,9 +88,9 @@
       "token": "nuro",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "105",
+        "jobs_seen": "91",
         "intern_titles_seen": 1
       }
     },
@@ -102,9 +102,9 @@
       "token": "flyzipline",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "310",
+        "jobs_seen": "299",
         "intern_titles_seen": 42
       }
     },
@@ -116,9 +116,9 @@
       "token": "astranis",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "161",
+        "jobs_seen": "166",
         "intern_titles_seen": 16
       }
     },
@@ -130,9 +130,9 @@
       "token": "neuralink",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "76",
+        "jobs_seen": "77",
         "intern_titles_seen": 18
       }
     },
@@ -144,9 +144,9 @@
       "token": "relativity",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "401",
+        "jobs_seen": "408",
         "intern_titles_seen": 0
       }
     },
@@ -158,9 +158,9 @@
       "token": "rocketlab",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "559",
+        "jobs_seen": "552",
         "intern_titles_seen": 27
       }
     },
@@ -172,9 +172,9 @@
       "token": "sambanovasystems",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "94",
+        "jobs_seen": "100",
         "intern_titles_seen": 0
       }
     },
@@ -186,9 +186,9 @@
       "token": "lightmatter",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "89",
+        "jobs_seen": "86",
         "intern_titles_seen": 0
       }
     },
@@ -200,9 +200,9 @@
       "token": "psiquantum",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "109",
+        "jobs_seen": "105",
         "intern_titles_seen": 6
       }
     },
@@ -214,9 +214,9 @@
       "token": "ionq",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "99",
+        "jobs_seen": "111",
         "intern_titles_seen": 0
       }
     },
@@ -228,7 +228,7 @@
       "token": "figureai",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "100",
         "intern_titles_seen": 4
@@ -242,9 +242,9 @@
       "token": "apptronik",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "87",
+        "jobs_seen": "77",
         "intern_titles_seen": 0
       }
     },
@@ -256,9 +256,9 @@
       "token": "redwoodmaterials",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "94",
+        "jobs_seen": "99",
         "intern_titles_seen": 0
       }
     },
@@ -270,7 +270,7 @@
       "token": "shieldai",
       "status": "empty",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "intern_titles_seen": 0
@@ -284,9 +284,9 @@
       "token": "planetlabs",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "116",
+        "jobs_seen": "115",
         "intern_titles_seen": 2
       }
     },
@@ -298,9 +298,9 @@
       "token": "hawkeye360",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "33",
+        "jobs_seen": "37",
         "intern_titles_seen": 0
       }
     },
@@ -312,9 +312,9 @@
       "token": "purestorage",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "421",
+        "jobs_seen": "457",
         "intern_titles_seen": 0
       },
       "note": "Board token \"purestorage\"; the API reports the company name as Everpure."
@@ -327,9 +327,9 @@
       "token": "verkada",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "339",
+        "jobs_seen": "349",
         "intern_titles_seen": 4
       }
     },
@@ -341,9 +341,9 @@
       "token": "helion",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "58",
+        "jobs_seen": "60",
         "intern_titles_seen": 0
       },
       "tried": [
@@ -362,9 +362,9 @@
       "token": "cerebras",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "108",
+        "jobs_seen": "113",
         "intern_titles_seen": 0
       },
       "tried": [
@@ -383,9 +383,9 @@
       "token": "formenergy",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "201",
+        "jobs_seen": "187",
         "intern_titles_seen": 0
       },
       "tried": [
@@ -404,9 +404,9 @@
       "token": "samsara",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "297",
+        "jobs_seen": "312",
         "intern_titles_seen": 3
       }
     },
@@ -418,9 +418,9 @@
       "token": "formlabs",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "286",
+        "jobs_seen": "279",
         "intern_titles_seen": 5
       }
     },
@@ -432,9 +432,9 @@
       "token": "oura",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "97",
+        "jobs_seen": "107",
         "intern_titles_seen": 0
       }
     },
@@ -446,9 +446,9 @@
       "token": "motional",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "75",
+        "jobs_seen": "76",
         "intern_titles_seen": 2
       }
     },
@@ -460,9 +460,9 @@
       "token": "agilityrobotics",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "67",
+        "jobs_seen": "60",
         "intern_titles_seen": 0
       }
     },
@@ -474,7 +474,7 @@
       "token": "magicleap",
       "status": "not_found",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "intern_titles_seen": 0
@@ -494,9 +494,9 @@
       "token": "epirus",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "46",
+        "jobs_seen": "44",
         "intern_titles_seen": 0
       }
     },
@@ -508,9 +508,9 @@
       "token": "aeva",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "52",
+        "jobs_seen": "47",
         "intern_titles_seen": 0
       },
       "tried": [
@@ -529,7 +529,7 @@
       "token": "dexterity",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "10",
         "intern_titles_seen": 0
@@ -550,9 +550,9 @@
       "token": "skydio",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "187",
+        "jobs_seen": "186",
         "intern_titles_seen": 1
       },
       "tried": [
@@ -576,7 +576,7 @@
       "token": "boom",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "9",
         "intern_titles_seen": 0
@@ -602,9 +602,9 @@
       "token": "gecko-robotics",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "25",
+        "jobs_seen": "22",
         "intern_titles_seen": 0
       },
       "tried": [
@@ -628,9 +628,9 @@
       "token": "vardaspace",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "132",
+        "jobs_seen": "116",
         "intern_titles_seen": 14
       }
     },
@@ -642,9 +642,9 @@
       "token": "muonspace",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "123",
+        "jobs_seen": "116",
         "intern_titles_seen": 0
       }
     },
@@ -656,9 +656,9 @@
       "token": "vast",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "204",
+        "jobs_seen": "201",
         "intern_titles_seen": 0
       }
     },
@@ -670,9 +670,9 @@
       "token": "archer56",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "77",
+        "jobs_seen": "79",
         "intern_titles_seen": 0
       }
     },
@@ -684,9 +684,9 @@
       "token": "saronic",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "313",
+        "jobs_seen": "321",
         "intern_titles_seen": 0
       }
     },
@@ -698,9 +698,9 @@
       "token": "hermeus",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "78",
+        "jobs_seen": "79",
         "intern_titles_seen": 0
       },
       "tried": [
@@ -724,9 +724,9 @@
       "token": "lucidmotors",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "514",
+        "jobs_seen": "540",
         "intern_titles_seen": 0
       }
     },
@@ -738,7 +738,7 @@
       "token": "spire",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "21",
         "intern_titles_seen": 0
@@ -752,9 +752,9 @@
       "token": "blacksky",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "38",
+        "jobs_seen": "31",
         "intern_titles_seen": 0
       }
     },
@@ -766,9 +766,9 @@
       "token": "kodiak",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "46",
+        "jobs_seen": "44",
         "intern_titles_seen": 0
       }
     },
@@ -780,9 +780,9 @@
       "token": "maymobility",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "34",
+        "jobs_seen": "31",
         "intern_titles_seen": 0
       }
     },
@@ -794,9 +794,9 @@
       "token": "rigetti",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "10",
+        "jobs_seen": "12",
         "intern_titles_seen": 0
       },
       "tried": [
@@ -815,9 +815,9 @@
       "token": "atomcomputing",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "43",
+        "jobs_seen": "46",
         "intern_titles_seen": 0
       },
       "tried": [
@@ -836,9 +836,9 @@
       "token": "sila",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "214",
+        "jobs_seen": "211",
         "intern_titles_seen": 0
       }
     },
@@ -850,9 +850,9 @@
       "token": "waabi",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "79",
+        "jobs_seen": "70",
         "intern_titles_seen": 0
       }
     },
@@ -864,9 +864,9 @@
       "token": "1x",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "120",
+        "jobs_seen": "121",
         "intern_titles_seen": 0
       }
     },
@@ -878,9 +878,9 @@
       "token": "physicalintelligence",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "45",
+        "jobs_seen": "43",
         "intern_titles_seen": 1
       }
     },
@@ -892,9 +892,9 @@
       "token": "matx",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "38",
+        "jobs_seen": "52",
         "intern_titles_seen": 0
       }
     },
@@ -906,7 +906,7 @@
       "token": "extropic",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "10",
         "intern_titles_seen": 0
@@ -920,7 +920,7 @@
       "token": "thebotcompany",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "8",
         "intern_titles_seen": 0
@@ -934,9 +934,9 @@
       "token": "quilter",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "12",
+        "jobs_seen": "13",
         "intern_titles_seen": 0
       }
     },
@@ -948,7 +948,7 @@
       "token": "tenstorrent",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "144",
         "intern_titles_seen": 0
@@ -969,9 +969,9 @@
       "token": "cfsenergy",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "135",
+        "jobs_seen": "140",
         "intern_titles_seen": 0
       },
       "tried": [
@@ -1000,9 +1000,9 @@
       "token": "CesiumAstro",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "391",
+        "jobs_seen": "419",
         "intern_titles_seen": 0
       },
       "tried": [
@@ -1031,7 +1031,7 @@
       "token": "k2spacecorporation",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "248",
         "intern_titles_seen": 6
@@ -1062,9 +1062,9 @@
       "token": "peloton",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "40",
+        "jobs_seen": "47",
         "intern_titles_seen": 0
       }
     },
@@ -1076,9 +1076,9 @@
       "token": "roku",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "88",
+        "jobs_seen": "83",
         "intern_titles_seen": 0
       }
     },
@@ -1090,9 +1090,9 @@
       "token": "oklo",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "51",
+        "jobs_seen": "49",
         "intern_titles_seen": 0
       }
     },
@@ -1104,9 +1104,9 @@
       "token": "kairospower",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "88",
+        "jobs_seen": "87",
         "intern_titles_seen": 5
       }
     },
@@ -1118,9 +1118,9 @@
       "token": "span",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "32",
+        "jobs_seen": "36",
         "intern_titles_seen": 0
       },
       "tried": [
@@ -1139,9 +1139,9 @@
       "token": "eightsleep",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "32",
+        "jobs_seen": "27",
         "intern_titles_seen": 0
       },
       "tried": [
@@ -1160,7 +1160,7 @@
       "token": "whoop",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "105",
         "intern_titles_seen": 0
@@ -1181,9 +1181,9 @@
       "token": "standardbots",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "22",
+        "jobs_seen": "25",
         "intern_titles_seen": 0
       }
     },
@@ -1195,9 +1195,9 @@
       "token": "brinc",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "26",
+        "jobs_seen": "27",
         "intern_titles_seen": 0
       }
     },
@@ -1209,9 +1209,9 @@
       "token": "lambda",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "101",
+        "jobs_seen": "117",
         "intern_titles_seen": 0
       }
     },
@@ -1223,9 +1223,9 @@
       "token": "crusoe",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "290",
+        "jobs_seen": "278",
         "intern_titles_seen": 0
       }
     },
@@ -1237,9 +1237,9 @@
       "token": "coreweave",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "317",
+        "jobs_seen": "331",
         "intern_titles_seen": 0
       }
     },
@@ -1251,9 +1251,9 @@
       "token": "tonal",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "26",
+        "jobs_seen": "27",
         "intern_titles_seen": 0
       },
       "tried": [
@@ -1272,9 +1272,9 @@
       "token": "axon",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "465",
+        "jobs_seen": "462",
         "intern_titles_seen": 1
       }
     },
@@ -1286,9 +1286,9 @@
       "token": "simplisafe",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "50",
+        "jobs_seen": "44",
         "intern_titles_seen": 0
       }
     },
@@ -1300,9 +1300,9 @@
       "token": "gomotive",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "189",
+        "jobs_seen": "176",
         "intern_titles_seen": 1
       }
     },
@@ -1314,7 +1314,7 @@
       "token": "ursamajor",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "136",
         "intern_titles_seen": 0
@@ -1328,9 +1328,9 @@
       "token": "asteralabs",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "178",
+        "jobs_seen": "177",
         "intern_titles_seen": 3
       }
     },
@@ -1342,7 +1342,7 @@
       "token": "butterflynetwork",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "15",
         "intern_titles_seen": 0
@@ -1356,9 +1356,9 @@
       "token": "markforged",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "1",
+        "jobs_seen": "3",
         "intern_titles_seen": 0
       }
     },
@@ -1370,7 +1370,7 @@
       "token": "carbonrobotics",
       "status": "not_found",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "intern_titles_seen": 0
@@ -1390,9 +1390,9 @@
       "token": "pathrobotics",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "62",
+        "jobs_seen": "72",
         "intern_titles_seen": 0
       }
     },
@@ -1404,9 +1404,9 @@
       "token": "divergent",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "149",
+        "jobs_seen": "144",
         "intern_titles_seen": 2
       }
     },
@@ -1418,9 +1418,9 @@
       "token": "loftorbital",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "85",
+        "jobs_seen": "80",
         "intern_titles_seen": 0
       }
     },
@@ -1432,9 +1432,9 @@
       "token": "capellaspace",
       "status": "ok",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "8",
+        "jobs_seen": "13",
         "intern_titles_seen": 0
       },
       "candidates": [
@@ -1452,7 +1452,7 @@
       "token": "impinj",
       "status": "empty",
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "intern_titles_seen": 0
@@ -1480,7 +1480,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -1596,7 +1596,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -1625,7 +1625,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -1682,7 +1682,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -1739,7 +1739,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -1767,7 +1767,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -1820,7 +1820,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -1861,7 +1861,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -1881,7 +1881,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -1901,7 +1901,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -1921,7 +1921,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -1941,7 +1941,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -1961,7 +1961,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2006,7 +2006,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2030,7 +2030,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2054,7 +2054,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2099,7 +2099,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2119,7 +2119,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2143,7 +2143,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2163,7 +2163,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2183,7 +2183,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2203,7 +2203,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2223,7 +2223,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2243,7 +2243,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2263,7 +2263,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2287,7 +2287,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2311,9 +2311,9 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
-        "jobs_seen": "59",
+        "jobs_seen": "61",
         "result": "HTTP 404 for every candidate"
       }
     },
@@ -2331,7 +2331,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2355,7 +2355,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2375,7 +2375,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2399,7 +2399,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2419,7 +2419,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2439,7 +2439,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2459,7 +2459,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2479,7 +2479,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2499,7 +2499,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2519,7 +2519,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2539,7 +2539,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2559,7 +2559,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2579,7 +2579,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2599,7 +2599,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2623,7 +2623,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2643,7 +2643,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2663,7 +2663,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2683,7 +2683,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2707,7 +2707,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2731,7 +2731,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2755,7 +2755,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2775,7 +2775,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2799,7 +2799,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2819,7 +2819,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2839,7 +2839,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2859,7 +2859,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2879,7 +2879,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2899,7 +2899,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2919,7 +2919,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2939,7 +2939,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2959,7 +2959,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2979,7 +2979,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -2999,7 +2999,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -3019,7 +3019,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
@@ -3039,7 +3039,7 @@
         }
       ],
       "probe": {
-        "probed_on": "2026-12-02",
+        "probed_on": "2026-12-10",
         "method": "live",
         "jobs_seen": "0",
         "result": "HTTP 404 for every candidate"
