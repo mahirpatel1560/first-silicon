@@ -2,6 +2,34 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r1j2a0gf1dlku7n",
+   "company": "Muon Space",
+   "title": "GNC Software Engineering Intern (Summer 2027)",
+   "first_seen": "2026-09-30",
+   "closed_on": "2026-12-11"
+  },
+  {
+   "id": "r0s2yzra1jkw9sg",
+   "company": "Formlabs",
+   "title": "Hardware R&D Engineering Intern (Winter/Spring 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-11"
+  },
+  {
+   "id": "r18a5wdq0o8mem4",
+   "company": "Formlabs",
+   "title": "Hardware Systems Integration Intern (Winter/Spring 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-11"
+  },
+  {
+   "id": "r1snw4b10mvt16b",
+   "company": "Zipline",
+   "title": "Controls Engineer Intern (Spring 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-11"
+  },
+  {
    "id": "r17c4d2h1hkeab1",
    "company": "Astranis",
    "title": "Software Defined Radio Hardware Intern (Winter 2027)",
