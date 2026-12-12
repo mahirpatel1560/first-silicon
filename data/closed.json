@@ -2,6 +2,27 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r1rieb2b0eliz41",
+   "company": "Lightmatter",
+   "title": "Product & Test Engineering, Intern Summer 2027",
+   "first_seen": "2026-11-17",
+   "closed_on": "2026-12-12"
+  },
+  {
+   "id": "r1kful0r0da4sa7",
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Systems Engineer, Autonomous Vehicle Networks & Diagnostics",
+   "first_seen": "2026-09-25",
+   "closed_on": "2026-12-12"
+  },
+  {
+   "id": "r0pvrg4q128tm4m",
+   "company": "Vast",
+   "title": "Emerging Talent - Electrical Engineering Internship",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-12"
+  },
+  {
    "id": "r1j2a0gf1dlku7n",
    "company": "Muon Space",
    "title": "GNC Software Engineering Intern (Summer 2027)",
@@ -1190,13 +1211,6 @@
    "title": "Electrical Engineering Spring Co-op (January 2027) (R4475)",
    "first_seen": "2026-09-24",
    "closed_on": "2026-10-13"
-  },
-  {
-   "id": "r048ezow0altxqo",
-   "company": "Etched",
-   "title": "RTL Intern",
-   "first_seen": "2026-09-24",
-   "closed_on": "2026-10-12"
   }
  ]
 }

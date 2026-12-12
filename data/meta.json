@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "last_run": "2026-12-11T04:24:14.444Z",
+  "last_run": "2026-12-12T04:12:04.323Z",
   "source": "live",
   "status": "ok",
   "boards": {
@@ -11,31 +11,31 @@
     "failed": 0,
     "failed_list": []
   },
-  "postings_seen": 17339,
+  "postings_seen": 17381,
   "internships_seen": 601,
   "hardware_internship_postings": 198,
   "counts": {
     "roles": 190,
-    "internships": 169,
-    "coops": 21,
+    "internships": 168,
+    "coops": 22,
     "fs": 4,
     "jplus": 38,
     "unspecified": 148,
-    "citizenship_free": 75,
-    "new_this_week": 7,
+    "citizenship_free": 74,
+    "new_this_week": 10,
     "remote": 11,
     "companies": 37,
     "by_discipline": {
-      "test": 71,
+      "test": 69,
       "pcb": 49,
-      "embedded": 40,
+      "embedded": 41,
       "controls": 33,
       "digital": 19,
       "photonics": 17,
       "rf": 17,
       "analog": 11,
-      "general": 10,
-      "power": 6,
+      "general": 9,
+      "power": 7,
       "process": 1
     },
     "by_term": {
@@ -47,7 +47,7 @@
       "Winter 2026": 1
     }
   },
-  "new_since_last_run": 2,
-  "closed_since_last_run": 4,
+  "new_since_last_run": 3,
+  "closed_since_last_run": 3,
   "carried_over_from_failed_boards": 0
 }
