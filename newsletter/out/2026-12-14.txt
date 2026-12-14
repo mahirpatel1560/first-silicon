@@ -1,0 +1,57 @@
+Subject: 10 new hardware internships this week at 7 companies
+
+FIRST SILICON WEEKLY · December 14, 2026
+
+10 hardware internships and co-ops at 7 companies were first seen in the last 7 days, grouped by discipline below. No postings say freshmen or sophomores can apply right now. 6 don't list a class year at all: apply to those unless the posting says juniors/seniors or a graduation date you can't meet.
+Labels are automatic. Always check the posting on the employer's site.
+
+== EMBEDDED SYSTEMS & FIRMWARE (4) ==
+- Rocket Lab: Flight Software Intern Summer 2027
+  Long Beach, CA · Class year not stated · US person / PR, ITAR / export
+  https://job-boards.greenhouse.io/rocketlab/jobs/8232634003
+- Cerebras Systems: Electrical Engineer New Grad
+  Sunnyvale, CA · Class year not stated
+  https://jobs.ashbyhq.com/cerebras/1b4ca166-72a2-4af2-9910-6b3bfd61a676
+- Cerebras Systems: Power Validation Engineer New Grad
+  Sunnyvale, CA · Class year not stated
+  https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490
+- Cerebras Systems: System Engineer Intern
+  Sunnyvale, CA · Class year not stated
+  https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b
+
+== RF, MICROWAVE & WIRELESS (1) ==
+- Cerebras Systems: SI/PI Intern
+  Sunnyvale, CA · Juniors+
+  https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75
+
+== POWER ELECTRONICS (1) ==
+- Redwood Materials: Power Systems Intern
+  San Francisco, CA · Juniors+
+  https://boards.greenhouse.io/redwoodmaterials/jobs/6285969004?gh_jid=6285969004
+
+== PCB & HARDWARE DESIGN (1) ==
+- Hermeus: Avionics Manufacturing Engineering Intern - Spring 2027
+  Atlanta, GA · Juniors+ · US person / PR, ITAR / export
+  https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246
+
+== TEST, VALIDATION & RELIABILITY (2) ==
+- Planet: Intern, Spacecraft Systems Engineering
+  San Francisco, CA · Class year not stated · ITAR / export
+  https://job-boards.greenhouse.io/planetlabs/jobs/8458229
+- Lightmatter: Laser Development Intern – Summer 2027
+  Mountain View, CA · Juniors+ · ITAR / export
+  https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008
+
+== CONTROLS, ROBOTICS & GNC (1) ==
+- CesiumAstro: Summer 2027 - GNC Internship
+  Huntsville, AL · Class year not stated · US person / PR, ITAR / export
+  https://jobs.lever.co/CesiumAstro/cc0469fd-0e86-4d39-88ce-2dfc4ede1cc8
+
+== PROGRAM DEADLINES (NEXT 60 DAYS) ==
+- January 31, 2027 (48 days): Summer Undergraduate Research Fellowship (SURF), Summer 2027 · https://www.nist.gov/surf
+
+Full list with filters: https://firstsilicon.pages.dev/?utm_source=newsletter&utm_medium=email&utm_campaign=digest-2026-12-14
+
+You are receiving this because you subscribed at firstsilicon.pages.dev.
+Unsubscribe: {{UNSUBSCRIBE_URL}}
+{{MAILING_ADDRESS}}
