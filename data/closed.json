@@ -2,6 +2,69 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r1p9m0hh1poynhh",
+   "company": "Samsara",
+   "title": "Product Design (Mechanical Engineering) Co-Op",
+   "first_seen": "2026-11-16",
+   "closed_on": "2026-12-15"
+  },
+  {
+   "id": "r09lnip81bnn0se",
+   "company": "Skydio",
+   "title": "Embedded Software Engineer Intern - Winter 2027",
+   "first_seen": "2026-10-23",
+   "closed_on": "2026-12-15"
+  },
+  {
+   "id": "r0pv910r1iy4pkb",
+   "company": "Rocket Lab",
+   "title": "Ground Systems Engineering Intern Spring 2027",
+   "first_seen": "2026-10-13",
+   "closed_on": "2026-12-15"
+  },
+  {
+   "id": "r1k1iknh0ccwzjt",
+   "company": "Helion",
+   "title": "Electrical Engineering Summer 2027 Intern",
+   "first_seen": "2026-10-03",
+   "closed_on": "2026-12-15"
+  },
+  {
+   "id": "r17m0s070yozqd5",
+   "company": "Astranis",
+   "title": "Antenna Associate (Winter 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-15"
+  },
+  {
+   "id": "r1kv07bb0e3hh2b",
+   "company": "Astranis",
+   "title": "Antenna Intern (Winter 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-15"
+  },
+  {
+   "id": "r0387w811x8fz6d",
+   "company": "Astranis",
+   "title": "Environmental Test Engineer Associate (Winter 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-15"
+  },
+  {
+   "id": "r01sadap0q5b5dr",
+   "company": "Astranis",
+   "title": "Environmental Test Engineer Intern (Winter 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-15"
+  },
+  {
+   "id": "r1b1p3xu1mo5v4u",
+   "company": "Skydio",
+   "title": "Camera & Imaging Intern",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-15"
+  },
+  {
    "id": "r1id7jlp0urrspx",
    "company": "Rocket Lab",
    "title": "Ground Systems Engineering Intern",
@@ -1162,20 +1225,6 @@
    "title": "Electrical Engineer Intern - Winter 2027",
    "first_seen": "2026-09-24",
    "closed_on": "2026-10-16"
-  },
-  {
-   "id": "r11yih6r1s5nsfn",
-   "company": "Commonwealth Fusion Systems",
-   "title": "Intern - NRad & Nuclear/Systems Engineer - Summer 2027",
-   "first_seen": "2026-10-10",
-   "closed_on": "2026-10-15"
-  },
-  {
-   "id": "r1v56bxt01ho1q5",
-   "company": "Rocket Lab",
-   "title": "Radio Frequency Test Engineer Intern",
-   "first_seen": "2026-10-09",
-   "closed_on": "2026-10-15"
   }
  ]
 }
