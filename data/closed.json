@@ -2,6 +2,48 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r17farku1kcy74u",
+   "company": "Planet",
+   "title": "Intern, Spacecraft Systems Engineering",
+   "first_seen": "2026-12-11",
+   "closed_on": "2026-12-16"
+  },
+  {
+   "id": "r12oqz1v1xzlbnp",
+   "company": "Rocket Lab",
+   "title": "RF Design Intern",
+   "first_seen": "2026-12-02",
+   "closed_on": "2026-12-16"
+  },
+  {
+   "id": "r001qs3s03anwyq",
+   "company": "Anduril Industries",
+   "title": "Winter 2027 Systems Engineer Co-op",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-16"
+  },
+  {
+   "id": "r1rbrwco19ifjvc",
+   "company": "Saronic Technologies",
+   "title": "Forward Deployed Engineer Intern (Summer 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-16"
+  },
+  {
+   "id": "r0tva2vk0t8qjt2",
+   "company": "PsiQuantum",
+   "title": "Intern, Optical Packaging and Characterization Engineer",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-16"
+  },
+  {
+   "id": "r1rokm8j1pe1e3t",
+   "company": "Figure",
+   "title": "Validation Engineering Intern [Winter 2027]",
+   "first_seen": "2026-10-07",
+   "closed_on": "2026-12-16"
+  },
+  {
    "id": "r057zjlv1vmc5s7",
    "company": "Skydio",
    "title": "Hardware Test and Reliability Intern - Summer 2027",

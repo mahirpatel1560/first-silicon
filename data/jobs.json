@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T05:01:55.608Z",
- "count": 178,
+ "generated_at": "2026-12-16T20:17:37.568Z",
+ "count": 173,
  "jobs": [
   {
    "id": "r10egc760njbrsu",
@@ -520,44 +520,6 @@
    ]
   },
   {
-   "id": "r17farku1kcy74u",
-   "company": "Planet",
-   "company_slug": "planet",
-   "title": "Intern, Spacecraft Systems Engineering",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458229",
-   "ats": "greenhouse",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "regions": [
-    "us"
-   ],
-   "workplace": "onsite",
-   "type": "internship",
-   "terms": [
-    "Summer 2027"
-   ],
-   "year_hint": null,
-   "disciplines": [
-    "test"
-   ],
-   "class_year": "unspecified",
-   "flags": [
-    "export"
-   ],
-   "hw_score": 51,
-   "posted": "2026-12-08",
-   "updated": "2026-12-10",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
-   "snippet": "EAR/ITAR Requirements:",
-   "pay": "",
-   "also": 0,
-   "source_ids": [
-    "greenhouse:planetlabs:8458229"
-   ]
-  },
-  {
    "id": "r12lrqdu1xvu1no",
    "company": "Crusoe",
    "company_slug": "crusoe",
@@ -634,44 +596,6 @@
    "also": 0,
    "source_ids": [
     "greenhouse:andurilindustries:5313298007"
-   ]
-  },
-  {
-   "id": "r12oqz1v1xzlbnp",
-   "company": "Rocket Lab",
-   "company_slug": "rocket-lab",
-   "title": "RF Design Intern",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8217182003",
-   "ats": "greenhouse",
-   "locations": [
-    "Long Beach, CA"
-   ],
-   "regions": [
-    "us"
-   ],
-   "workplace": "onsite",
-   "type": "internship",
-   "terms": [],
-   "year_hint": null,
-   "disciplines": [
-    "rf",
-    "pcb"
-   ],
-   "class_year": "unspecified",
-   "flags": [
-    "residency",
-    "export"
-   ],
-   "hw_score": 100,
-   "posted": "2026-12-01",
-   "updated": "2026-12-14",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
-   "snippet": "To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or…",
-   "pay": "",
-   "also": 0,
-   "source_ids": [
-    "greenhouse:rocketlab:8217182003"
    ]
   },
   {
@@ -1611,7 +1535,7 @@
    "updated": "2026-11-19",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-16",
-   "snippet": "​Currently enrolled in a graduate engineering program, preferably in an ECE, EE or Computer Engineering degree Export Control",
+   "snippet": "Currently enrolled in a graduate engineering program, preferably in an ECE, EE or Computer Engineering degree Export Control",
    "pay": "",
    "also": 2,
    "source_ids": [
@@ -2612,7 +2536,7 @@
    "company": "Varda Space Industries",
    "company_slug": "varda",
    "title": "Pharmaceutical Lab Internship (Crystallization) Summer 2027",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8040897003",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8040897003?gh_jid=8040897003",
    "ats": "greenhouse",
    "locations": [
     "El Segundo, California, United States"
@@ -2636,7 +2560,7 @@
    ],
    "hw_score": 47,
    "posted": "2026-10-22",
-   "updated": "2026-12-01",
+   "updated": "2026-12-16",
    "first_seen": "2026-10-22",
    "last_seen": "2026-12-16",
    "snippet": "ITAR Requirements",
@@ -3280,7 +3204,7 @@
    "company": "Varda Space Industries",
    "company_slug": "varda",
    "title": "Avionics Engineering Internship - Summer 2027",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010158003",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010158003?gh_jid=8010158003",
    "ats": "greenhouse",
    "locations": [
     "El Segundo, California, United States"
@@ -3304,7 +3228,7 @@
    ],
    "hw_score": 100,
    "posted": "2026-10-01",
-   "updated": "2026-12-01",
+   "updated": "2026-12-16",
    "first_seen": "2026-10-03",
    "last_seen": "2026-12-16",
    "snippet": "Entering Junior year or later in your academic program ITAR Requirements",
@@ -3319,7 +3243,7 @@
    "company": "Varda Space Industries",
    "company_slug": "varda",
    "title": "Flight Software Internship - Summer 2027",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003?gh_jid=8010159003",
    "ats": "greenhouse",
    "locations": [
     "El Segundo, California, United States"
@@ -3343,7 +3267,7 @@
    ],
    "hw_score": 97,
    "posted": "2026-10-01",
-   "updated": "2026-12-01",
+   "updated": "2026-12-16",
    "first_seen": "2026-10-03",
    "last_seen": "2026-12-16",
    "snippet": "ITAR Requirements",
@@ -3358,7 +3282,7 @@
    "company": "Varda Space Industries",
    "company_slug": "varda",
    "title": "Manufacturing Engineering Internship - Summer 2027",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003?gh_jid=8010166003",
    "ats": "greenhouse",
    "locations": [
     "El Segundo, California, United States"
@@ -3382,7 +3306,7 @@
    ],
    "hw_score": 48,
    "posted": "2026-10-01",
-   "updated": "2026-12-01",
+   "updated": "2026-12-16",
    "first_seen": "2026-10-03",
    "last_seen": "2026-12-16",
    "snippet": "ITAR Requirements",
@@ -3397,7 +3321,7 @@
    "company": "Varda Space Industries",
    "company_slug": "varda",
    "title": "Vehicle Integration & Test Internship - Summer 2027",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010170003",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010170003?gh_jid=8010170003",
    "ats": "greenhouse",
    "locations": [
     "El Segundo, California, United States"
@@ -3421,7 +3345,7 @@
    ],
    "hw_score": 85,
    "posted": "2026-10-01",
-   "updated": "2026-12-01",
+   "updated": "2026-12-16",
    "first_seen": "2026-10-03",
    "last_seen": "2026-12-16",
    "snippet": "ITAR Requirements",
@@ -5013,47 +4937,6 @@
    ]
   },
   {
-   "id": "r001qs3s03anwyq",
-   "company": "Anduril Industries",
-   "company_slug": "anduril",
-   "title": "Winter 2027 Systems Engineer Co-op",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007",
-   "ats": "greenhouse",
-   "locations": [
-    "Quincy, Massachusetts, United States"
-   ],
-   "regions": [
-    "us"
-   ],
-   "workplace": "onsite",
-   "type": "co-op",
-   "terms": [
-    "Winter 2027"
-   ],
-   "year_hint": null,
-   "disciplines": [
-    "test",
-    "controls"
-   ],
-   "class_year": "unspecified",
-   "flags": [
-    "residency",
-    "export",
-    "clearance"
-   ],
-   "hw_score": 66,
-   "posted": "2026-09-15",
-   "updated": "2026-12-11",
-   "first_seen": "2026-09-24",
-   "last_seen": "2026-12-16",
-   "snippet": "Must be a U.S. Person due to required access to U.S. export-controlled information or facilities;",
-   "pay": "",
-   "also": 0,
-   "source_ids": [
-    "greenhouse:andurilindustries:5236599007"
-   ]
-  },
-  {
    "id": "r17r6vij1ivu2b7",
    "company": "CesiumAstro",
    "company_slug": "cesiumastro",
@@ -5369,46 +5252,6 @@
    "also": 0,
    "source_ids": [
     "ashby:saronic:c7779462-3c4c-44d9-8314-1be93a0e478a"
-   ]
-  },
-  {
-   "id": "r1rbrwco19ifjvc",
-   "company": "Saronic Technologies",
-   "company_slug": "saronic",
-   "title": "Forward Deployed Engineer Intern (Summer 2027)",
-   "url": "https://jobs.ashbyhq.com/saronic/cffe4bc2-5f34-45bf-904d-e9a6c8a8e5ce",
-   "ats": "ashby",
-   "locations": [
-    "Austin, TX"
-   ],
-   "regions": [
-    "us"
-   ],
-   "workplace": "onsite",
-   "type": "internship",
-   "terms": [
-    "Summer 2027"
-   ],
-   "year_hint": null,
-   "disciplines": [
-    "test",
-    "controls"
-   ],
-   "class_year": "unspecified",
-   "flags": [
-    "residency",
-    "export"
-   ],
-   "hw_score": 50,
-   "posted": "2026-09-09",
-   "updated": null,
-   "first_seen": "2026-09-24",
-   "last_seen": "2026-12-16",
-   "snippet": "If this role is based in the United States, it requires access to export-controlled information or items that require “U.S. Person” status.",
-   "pay": "",
-   "also": 0,
-   "source_ids": [
-    "ashby:saronic:cffe4bc2-5f34-45bf-904d-e9a6c8a8e5ce"
    ]
   },
   {
@@ -5797,11 +5640,47 @@
    ]
   },
   {
+   "id": "r052jc5o13jfp4k",
+   "company": "Zipline",
+   "company_slug": "zipline",
+   "title": "Mechanical Engineer Intern (Summer 2027)",
+   "url": "https://www.zipline.com/open-roles/7866071003?gh_jid=7866071003",
+   "ats": "greenhouse",
+   "locations": [
+    "South San Francisco, California, USA"
+   ],
+   "regions": [
+    "us"
+   ],
+   "workplace": "onsite",
+   "type": "internship",
+   "terms": [
+    "Summer 2027"
+   ],
+   "year_hint": null,
+   "disciplines": [
+    "test"
+   ],
+   "class_year": "unspecified",
+   "flags": [],
+   "hw_score": 45,
+   "posted": "2026-08-18",
+   "updated": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "snippet": "",
+   "pay": "",
+   "also": 0,
+   "source_ids": [
+    "greenhouse:flyzipline:7866071003"
+   ]
+  },
+  {
    "id": "r0i2idww1w63ffk",
    "company": "Varda Space Industries",
    "company_slug": "varda",
    "title": "Manufacturing Engineering Internship - Spring 2027",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824767003",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824767003?gh_jid=7824767003",
    "ats": "greenhouse",
    "locations": [
     "El Segundo, California, United States"
@@ -5825,7 +5704,7 @@
    ],
    "hw_score": 48,
    "posted": "2026-08-07",
-   "updated": "2026-12-01",
+   "updated": "2026-12-16",
    "first_seen": "2026-09-24",
    "last_seen": "2026-12-16",
    "snippet": "ITAR Requirements",
@@ -5840,7 +5719,7 @@
    "company": "Varda Space Industries",
    "company_slug": "varda",
    "title": "Vehicle Integration & Test Internship - Spring 2027",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824772003",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824772003?gh_jid=7824772003",
    "ats": "greenhouse",
    "locations": [
     "El Segundo, California, United States"
@@ -5864,7 +5743,7 @@
    ],
    "hw_score": 85,
    "posted": "2026-08-07",
-   "updated": "2026-12-01",
+   "updated": "2026-12-16",
    "first_seen": "2026-09-24",
    "last_seen": "2026-12-16",
    "snippet": "ITAR Requirements",
@@ -6151,7 +6030,7 @@
    ],
    "hw_score": 45,
    "posted": "2026-06-11",
-   "updated": "2026-12-11",
+   "updated": "2026-12-16",
    "first_seen": "2026-09-24",
    "last_seen": "2026-12-16",
    "snippet": "Must be a U.S. Person due to required access to U.S. export-controlled information or facilities;",
@@ -6159,44 +6038,6 @@
    "also": 0,
    "source_ids": [
     "greenhouse:andurilindustries:5153218007"
-   ]
-  },
-  {
-   "id": "r0tva2vk0t8qjt2",
-   "company": "PsiQuantum",
-   "company_slug": "psiquantum",
-   "title": "Intern, Optical Packaging and Characterization Engineer",
-   "url": "https://www.psiquantum.com/apply?gh_jid=7761881003",
-   "ats": "greenhouse",
-   "locations": [
-    "Milpitas, California"
-   ],
-   "regions": [
-    "us"
-   ],
-   "workplace": "onsite",
-   "type": "internship",
-   "terms": [],
-   "year_hint": null,
-   "disciplines": [
-    "test",
-    "process",
-    "photonics"
-   ],
-   "class_year": "unspecified",
-   "flags": [
-    "residency"
-   ],
-   "hw_score": 100,
-   "posted": "2026-06-02",
-   "updated": "2026-12-07",
-   "first_seen": "2026-09-24",
-   "last_seen": "2026-12-16",
-   "snippet": "Variable based on permanent residency location",
-   "pay": "",
-   "also": 0,
-   "source_ids": [
-    "greenhouse:psiquantum:7761881003"
    ]
   },
   {
@@ -6485,43 +6326,6 @@
    "also": 0,
    "source_ids": [
     "greenhouse:neuralink:7090489003"
-   ]
-  },
-  {
-   "id": "r1rokm8j1pe1e3t",
-   "company": "Figure",
-   "company_slug": "figure",
-   "title": "Validation Engineering Intern [Winter 2027]",
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4606072006",
-   "ats": "greenhouse",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "regions": [
-    "us"
-   ],
-   "workplace": "onsite",
-   "type": "internship",
-   "terms": [
-    "Winter 2027"
-   ],
-   "year_hint": null,
-   "disciplines": [
-    "embedded",
-    "test"
-   ],
-   "class_year": "unspecified",
-   "flags": [],
-   "hw_score": 86,
-   "posted": "2025-10-01",
-   "updated": "2026-10-08",
-   "first_seen": "2026-10-07",
-   "last_seen": "2026-12-16",
-   "snippet": "",
-   "pay": "",
-   "also": 0,
-   "source_ids": [
-    "greenhouse:figureai:4606072006"
    ]
   },
   {
