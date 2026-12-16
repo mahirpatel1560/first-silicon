@@ -2,6 +2,41 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r057zjlv1vmc5s7",
+   "company": "Skydio",
+   "title": "Hardware Test and Reliability Intern - Summer 2027",
+   "first_seen": "2026-10-22",
+   "closed_on": "2026-12-16"
+  },
+  {
+   "id": "r0m4k6vc14up6dy",
+   "company": "Loft Orbital",
+   "title": "Antenna Design Intern: X-band Antenna Array Design for DOA applications",
+   "first_seen": "2026-11-10",
+   "closed_on": "2026-12-16"
+  },
+  {
+   "id": "r1sbbjb61yl4tva",
+   "company": "Zipline",
+   "title": "Firmware Engineer Intern (Spring 2027)",
+   "first_seen": "2026-10-10",
+   "closed_on": "2026-12-16"
+  },
+  {
+   "id": "r024pa5g0q1xtxo",
+   "company": "Eight Sleep",
+   "title": "Hardware Support & Test Intern",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-16"
+  },
+  {
+   "id": "r0ev34j61tsj3q6",
+   "company": "Zipline",
+   "title": "System Test Automation Intern (Spring 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-16"
+  },
+  {
    "id": "r1p9m0hh1poynhh",
    "company": "Samsara",
    "title": "Product Design (Mechanical Engineering) Co-Op",
@@ -1211,20 +1246,6 @@
    "title": "Power Electronics Intern (Fall 2026)",
    "first_seen": "2026-09-24",
    "closed_on": "2026-10-17"
-  },
-  {
-   "id": "r0mcyc8b0xsxe7h",
-   "company": "Commonwealth Fusion Systems",
-   "title": "Intern - Nuclear/Systems Engineer - Summer 2027",
-   "first_seen": "2026-10-15",
-   "closed_on": "2026-10-16"
-  },
-  {
-   "id": "r1og6srl0zyy809",
-   "company": "Skydio",
-   "title": "Electrical Engineer Intern - Winter 2027",
-   "first_seen": "2026-09-24",
-   "closed_on": "2026-10-16"
   }
  ]
 }
