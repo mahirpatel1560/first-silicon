@@ -2,6 +2,76 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r0au26s31e730v7",
+   "company": "Cerebras Systems",
+   "title": "Electrical Engineer New Grad",
+   "first_seen": "2026-12-10",
+   "closed_on": "2026-12-18"
+  },
+  {
+   "id": "r063cgx10076ant",
+   "company": "Cerebras Systems",
+   "title": "Power Validation Engineer New Grad",
+   "first_seen": "2026-12-10",
+   "closed_on": "2026-12-18"
+  },
+  {
+   "id": "r1ez1vy90k4k9mp",
+   "company": "Cerebras Systems",
+   "title": "SI/PI Intern",
+   "first_seen": "2026-12-10",
+   "closed_on": "2026-12-18"
+  },
+  {
+   "id": "r1jjnpze0y3pnti",
+   "company": "Cerebras Systems",
+   "title": "System Engineer Intern",
+   "first_seen": "2026-12-10",
+   "closed_on": "2026-12-18"
+  },
+  {
+   "id": "r12lrqdu1xvu1no",
+   "company": "Crusoe",
+   "title": "Digital Design Intern",
+   "first_seen": "2026-12-04",
+   "closed_on": "2026-12-18"
+  },
+  {
+   "id": "r19vy9us0my5pjk",
+   "company": "Lightmatter",
+   "title": "Photonics Engineer Intern - Summer 2027",
+   "first_seen": "2026-11-12",
+   "closed_on": "2026-12-18"
+  },
+  {
+   "id": "r0z42h8308ivr95",
+   "company": "Lightmatter",
+   "title": "Photonics Characterization Intern- Winter 2026",
+   "first_seen": "2026-11-06",
+   "closed_on": "2026-12-18"
+  },
+  {
+   "id": "r1gpoq451ij9j7h",
+   "company": "Waymo",
+   "title": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer Intern",
+   "first_seen": "2026-10-27",
+   "closed_on": "2026-12-18"
+  },
+  {
+   "id": "r0bhv3o81t6rwm4",
+   "company": "Astranis",
+   "title": "RF Hardware Associate (Winter 2027)",
+   "first_seen": "2026-10-03",
+   "closed_on": "2026-12-18"
+  },
+  {
+   "id": "r0cfc99602dtmgm",
+   "company": "Astranis",
+   "title": "RF Hardware Intern (Winter 2027)",
+   "first_seen": "2026-10-03",
+   "closed_on": "2026-12-18"
+  },
+  {
    "id": "r0gj6yah1w5q8tn",
    "company": "Figure",
    "title": "Embedded Software Engineering Intern [Winter 2027]",
