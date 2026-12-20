@@ -2,7 +2,7 @@
 
 162 internships and co-ops at 31 companies — PCB, embedded, RF, test, silicon — tagged by class year, discipline and citizenship. Updated every morning from the companies' own job boards. Filter the list at **[firstsilicon.pages.dev](https://firstsilicon.pages.dev/?ref=github)**.
 
-**Updated December 19, 2026** · 162 open roles · 7 new this week · 64 without citizenship or export flags
+**Updated December 20, 2026** · 162 open roles · 7 new this week · 64 without citizenship or export flags
 
 **Class year:** Only 4 postings say freshmen or sophomores can apply. 125 don't list a class year at all: apply to those unless the posting says juniors/seniors or a graduation date you can't meet.
 

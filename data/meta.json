@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "last_run": "2026-12-19T15:54:29.736Z",
+  "last_run": "2026-12-20T16:09:36.938Z",
   "source": "live",
   "status": "ok",
   "boards": {
@@ -11,7 +11,7 @@
     "failed": 0,
     "failed_list": []
   },
-  "postings_seen": 17417,
+  "postings_seen": 17422,
   "internships_seen": 562,
   "hardware_internship_postings": 169,
   "counts": {
@@ -44,7 +44,7 @@
       "Fall 2027": 1
     }
   },
-  "new_since_last_run": 1,
-  "closed_since_last_run": 3,
+  "new_since_last_run": 0,
+  "closed_since_last_run": 0,
   "carried_over_from_failed_boards": 0
 }
