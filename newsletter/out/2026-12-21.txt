@@ -1,0 +1,42 @@
+Subject: 7 new hardware internships this week at 3 companies
+
+FIRST SILICON WEEKLY · December 21, 2026
+
+7 hardware internships and co-ops at 3 companies were first seen in the last 7 days, grouped by discipline below. No postings say freshmen or sophomores can apply right now. 6 don't list a class year at all: apply to those unless the posting says juniors/seniors or a graduation date you can't meet.
+Labels are automatic. Always check the posting on the employer's site.
+
+== EMBEDDED SYSTEMS & FIRMWARE (4) ==
+- Planet: Intern, Electrical Engineer
+  San Francisco, CA · Class year not stated · ITAR / export
+  https://job-boards.greenhouse.io/planetlabs/jobs/8458174
+- Skydio: Image Quality Intern
+  FI Tampere · Class year not stated
+  https://jobs.ashbyhq.com/skydio/273efaaf-3425-460b-b5ec-8b8739d9a06a
+- Figure: Systems Integration Engineer Intern [Winter 2027]
+  San Jose, CA · Class year not stated
+  https://job-boards.greenhouse.io/figureai/jobs/4736285006
+- Figure: Embedded Software Engineering Intern [Summer 2027]
+  San Jose, CA · Juniors+
+  https://job-boards.greenhouse.io/figureai/jobs/4736969006
+
+== RF, MICROWAVE & WIRELESS (1) ==
+- Planet: Intern, RF Engineer
+  San Francisco, CA · Class year not stated · ITAR / export
+  https://job-boards.greenhouse.io/planetlabs/jobs/8458221
+
+== TEST, VALIDATION & RELIABILITY (2) ==
+- Figure: Test Automation Intern [Summer 2027]
+  San Jose, CA · Class year not stated
+  https://job-boards.greenhouse.io/figureai/jobs/4736958006
+- Skydio: Camera Systems Engineering Intern - Summer 2027
+  San Mateo, CA · Class year not stated
+  https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52
+
+== PROGRAM DEADLINES (NEXT 60 DAYS) ==
+- January 31, 2027 (41 days): Summer Undergraduate Research Fellowship (SURF), Summer 2027 · https://www.nist.gov/surf
+
+Full list with filters: https://firstsilicon.pages.dev/?utm_source=newsletter&utm_medium=email&utm_campaign=digest-2026-12-21
+
+You are receiving this because you subscribed at firstsilicon.pages.dev.
+Unsubscribe: {{UNSUBSCRIBE_URL}}
+{{MAILING_ADDRESS}}
