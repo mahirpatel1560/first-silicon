@@ -1,8 +1,8 @@
 # First Silicon: every hardware internship, labeled
 
-161 internships and co-ops at 31 companies — PCB, embedded, RF, test, silicon — tagged by class year, discipline and citizenship. Updated every morning from the companies' own job boards. Filter the list at **[firstsilicon.pages.dev](https://firstsilicon.pages.dev/?ref=github)**.
+160 internships and co-ops at 31 companies — PCB, embedded, RF, test, silicon — tagged by class year, discipline and citizenship. Updated every morning from the companies' own job boards. Filter the list at **[firstsilicon.pages.dev](https://firstsilicon.pages.dev/?ref=github)**.
 
-**Updated December 21, 2026** · 161 open roles · 7 new this week · 64 without citizenship or export flags
+**Updated December 22, 2026** · 160 open roles · 5 new this week · 65 without citizenship or export flags
 
 **Class year:** Only 4 postings say freshmen or sophomores can apply. 124 don't list a class year at all: apply to those unless the posting says juniors/seniors or a graduation date you can't meet.
 
@@ -14,17 +14,18 @@
 - **Flags**: `US citizen`, `US person / PR`, `ITAR / export`, `Clearance`, `No visa sponsorship` are detected from the posting text. No flag does not guarantee there is no restriction.
 - **Posted**: the employer's publish date when the job board provides one, otherwise the date we first saw it `(seen)`. `new` = first seen in the last 7 days (and, when dated, posted in the last 14).
 
-## Open roles (161, newest first)
+## Open roles (160, newest first)
 
 | Company | Role | Location | Discipline | Class year | Flags | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| Verkada | [Hardware Engineer (Summer Co-Op 2027)](https://job-boards.greenhouse.io/verkada/jobs/5331186007) | San Mateo, CA United States | PCB/hardware |  |  | Dec 21 · new |
 | Planet | [Intern, RF Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458221) | San Francisco, CA | RF/wireless, Test/validation |  | ITAR / export | Dec 18 · new |
 | Planet | [Intern, Electrical Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | San Francisco, CA | Embedded/firmware, PCB/hardware, Test/validation |  | ITAR / export | Dec 18 · new |
 | Figure | [Embedded Software Engineering Intern \[Summer 2027\]](https://job-boards.greenhouse.io/figureai/jobs/4736969006) | San Jose, CA | Embedded/firmware | Jr+ |  | Dec 16 · new |
 | Figure | [Test Automation Intern \[Summer 2027\]](https://job-boards.greenhouse.io/figureai/jobs/4736958006) | San Jose, CA | Test/validation |  |  | Dec 16 · new |
-| Skydio | [Camera Systems Engineering Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52) | San Mateo, CA · Remote | Test/validation, Photonics/optics |  |  | Dec 15 · new |
-| Skydio | [Image Quality Intern](https://jobs.ashbyhq.com/skydio/273efaaf-3425-460b-b5ec-8b8739d9a06a) | FI Tampere | Embedded/firmware, Test/validation, Photonics/optics |  |  | Dec 15 · new |
-| Figure | [Systems Integration Engineer Intern \[Winter 2027\]](https://job-boards.greenhouse.io/figureai/jobs/4736285006) | San Jose, CA | Embedded/firmware, Test/validation, Controls/robotics |  |  | Dec 14 · new |
+| Skydio | [Camera Systems Engineering Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52) | San Mateo, CA · Remote | Test/validation, Photonics/optics |  |  | Dec 15 |
+| Skydio | [Image Quality Intern](https://jobs.ashbyhq.com/skydio/273efaaf-3425-460b-b5ec-8b8739d9a06a) | FI Tampere | Embedded/firmware, Test/validation, Photonics/optics |  |  | Dec 15 |
+| Figure | [Systems Integration Engineer Intern \[Winter 2027\]](https://job-boards.greenhouse.io/figureai/jobs/4736285006) | San Jose, CA | Embedded/firmware, Test/validation, Controls/robotics |  |  | Dec 14 |
 | Redwood Materials | [Power Systems Intern](https://boards.greenhouse.io/redwoodmaterials/jobs/6285969004?gh_jid=6285969004) | San Francisco, CA | Power electronics | Jr+ |  | Dec 11 |
 | Rocket Lab | [Flight Software Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) | Long Beach, CA | Embedded/firmware |  | US person / PR, ITAR / export | Dec 11 |
 | Skydio | [Systems Engineering Intern](https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a) | San Mateo, CA · Remote | Test/validation |  |  | Dec 11 |
@@ -52,7 +53,6 @@
 | Lucid Motors | [Intern, Motor Control Software Development and Validation Engineer, Summer 2027](https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007) | Newark, CA | Power electronics, Test/validation, Controls/robotics | Jr+ | No visa sponsorship | Nov 19 |
 | Lucid Motors | [Intern, OTA Test and Validation Automation, Summer 2027](https://lucidmotors.com/careers/search/5290917007?gh_jid=5290917007) | Newark, CA | Test/validation |  | No visa sponsorship | Nov 19 |
 | Lucid Motors | [Intern, Simulation & Virtualization Engineer, Summer 2027](https://lucidmotors.com/careers/search/5290915007?gh_jid=5290915007) | Newark, CA | Test/validation |  | No visa sponsorship | Nov 19 |
-| Lightmatter | [Photonics Circuit Simulation Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479849008?gh_jid=5479849008) | Mountain View, CA | Photonics/optics | Jr+ | ITAR / export | Nov 18 |
 | Lightmatter | [Optical Packaging Integration Internship – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5478834008?gh_jid=5478834008) | Mountain View, CA | Photonics/optics | Jr+ | ITAR / export | Nov 16 |
 | Lightmatter | [Physical Design, Intern (Summer 2027)](https://boards.greenhouse.io/lightmatter/jobs/5481668008?gh_jid=5481668008) | Boston, MA | FPGA/RTL/ASIC | Jr+ | ITAR / export | Nov 13 |
 | Lightmatter | [Electrical Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473816008?gh_jid=5473816008) | Boston, MA; Mountain View, CA | PCB/hardware, Photonics/optics |  | ITAR / export | Nov 12 |
@@ -76,7 +76,6 @@
 | Rocket Lab | [Quality Engineering Intern Spring 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8042031003) | Long Beach, CA | Test/validation |  | US person / PR, ITAR / export | Oct 29 |
 | Waymo | [2027 Summer Intern, MS/PhD, Sensor Performance Engineer](https://careers.withwaymo.com/jobs?gh_jid=8319171) | Mountain View, CA | Photonics/optics | Jr+ |  | Oct 27 |
 | Commonwealth Fusion Systems | [Intern - Systems Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/32e62a79-eff5-4a58-83fd-51a60eb57707) | Devens, MA | General EE |  | ITAR / export | Oct 27 |
-| Commonwealth Fusion Systems | [Intern - Cryogenics Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f) | Devens, MA | General EE |  | ITAR / export | Oct 26 |
 | Skydio | [Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)](https://jobs.ashbyhq.com/skydio/05f020b1-9023-49c5-bac4-42dbd8552d3a) | Zurich, Switzerland | Controls/robotics |  |  | Oct 26 |
 | Varda Space Industries | [Pharmaceutical Lab Internship (Crystallization) Summer 2027](https://job-boards.greenhouse.io/vardaspace/jobs/8040897003?gh_jid=8040897003) | El Segundo, CA | Photonics/optics |  | US person / PR, ITAR / export | Oct 22 |
 | Skydio | [Electrical Engineer Intern](https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4) | San Mateo, CA · Remote | Embedded/firmware, PCB/hardware, Test/validation |  |  | Oct 20 |
@@ -140,7 +139,7 @@
 | Formlabs | [Electrical Engineering Intern (Summer 2027)](https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251) | Somerville, MA | Embedded/firmware, PCB/hardware |  |  | Sep 14 |
 | Formlabs | [Hardware R&D Engineering Intern (Summer 2027)](https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394) | Somerville, MA | PCB/hardware |  |  | Sep 14 |
 | Hermeus | [Avionics Electrical Engineering Intern - Summer 2027](https://jobs.lever.co/hermeus/b7babdb5-64ee-49ad-a193-918d6a31c462) | Atlanta, GA | PCB/hardware |  | US person / PR, ITAR / export | Sep 9 |
-| Rocket Lab | [Electrical Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) | Toronto, CAN; Pasadena, CA +1 more | Embedded/firmware, Test/validation, FPGA/RTL/ASIC, PCB/hardware |  | US person / PR, ITAR / export | Sep 9 |
+| Rocket Lab | [Electrical Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) | Toronto, CAN; Long Beach, CA +1 more | FPGA/RTL/ASIC, PCB/hardware, Embedded/firmware, Test/validation |  | US person / PR, ITAR / export | Sep 9 |
 | Saronic Technologies | [Electrical Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/c7779462-3c4c-44d9-8314-1be93a0e478a) | Austin, TX | Analog/mixed-signal, PCB/hardware, Controls/robotics |  | US person / PR, ITAR / export | Sep 9 |
 | Formlabs | [Hardware Reliability Intern (Summer 2027)](https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619) | Somerville, MA | Test/validation |  |  | Sep 8 |
 | Skydio | [Flight Test Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b) | San Mateo, CA | Test/validation |  |  | Sep 4 |
