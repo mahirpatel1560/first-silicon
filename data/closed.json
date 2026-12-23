@@ -2,6 +2,34 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r02p505m111wcti",
+   "company": "Commonwealth Fusion Systems",
+   "title": "Intern - R&D Test Engineer - Spring or Summer 2027",
+   "first_seen": "2026-10-30",
+   "closed_on": "2026-12-23"
+  },
+  {
+   "id": "r1slp7k503ezuc7",
+   "company": "Commonwealth Fusion Systems",
+   "title": "Intern - Systems Engineer - Summer 2027",
+   "first_seen": "2026-10-28",
+   "closed_on": "2026-12-23"
+  },
+  {
+   "id": "r0bivjsq0drzmsy",
+   "company": "Skydio",
+   "title": "Flight Test Intern - Summer 2027",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-23"
+  },
+  {
+   "id": "r0i2idww1w63ffk",
+   "company": "Varda Space Industries",
+   "title": "Manufacturing Engineering Internship - Spring 2027",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-23"
+  },
+  {
    "id": "r17amcfd0skws5d",
    "company": "Lightmatter",
    "title": "Photonics Circuit Simulation Intern – Summer 2027",
@@ -1281,20 +1309,6 @@
    "title": "Avionics Engineering Internship - Spring 2027",
    "first_seen": "2026-09-24",
    "closed_on": "2026-10-24"
-  },
-  {
-   "id": "r159vnvs1t1zehy",
-   "company": "Skydio",
-   "title": "Embedded Software Engineer Intern - Winer 2027",
-   "first_seen": "2026-10-21",
-   "closed_on": "2026-10-23"
-  },
-  {
-   "id": "r1s2ezmm03bqnak",
-   "company": "Hermeus",
-   "title": "Build Reliability Engineering Intern - Spring/Summer 2027",
-   "first_seen": "2026-09-24",
-   "closed_on": "2026-10-23"
   }
  ]
 }
