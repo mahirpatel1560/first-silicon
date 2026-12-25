@@ -2,7 +2,7 @@
 
 155 internships and co-ops at 30 companies — PCB, embedded, RF, test, silicon — tagged by class year, discipline and citizenship. Updated every morning from the companies' own job boards. Filter the list at **[firstsilicon.pages.dev](https://firstsilicon.pages.dev/?ref=github)**.
 
-**Updated December 24, 2026** · 155 open roles · 5 new this week · 63 without citizenship or export flags
+**Updated December 25, 2026** · 155 open roles · 4 new this week · 63 without citizenship or export flags
 
 **Class year:** Only 4 postings say freshmen or sophomores can apply. 120 don't list a class year at all: apply to those unless the posting says juniors/seniors or a graduation date you can't meet.
 
@@ -22,7 +22,7 @@
 | Astranis | [Avionics Intern (Spring 2027)](https://job-boards.greenhouse.io/astranis/jobs/4706026006) | San Francisco | PCB/hardware |  | US person / PR, ITAR / export | Dec 22 · new |
 | Verkada | [Hardware Engineer (Summer Co-Op 2027)](https://job-boards.greenhouse.io/verkada/jobs/5331186007) | San Mateo, CA United States | PCB/hardware |  |  | Dec 21 · new |
 | Planet | [Intern, RF Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458221) | San Francisco, CA | RF/wireless, Test/validation |  | ITAR / export | Dec 18 · new |
-| Planet | [Intern, Electrical Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | San Francisco, CA | Embedded/firmware, PCB/hardware, Test/validation |  | ITAR / export | Dec 18 · new |
+| Planet | [Intern, Electrical Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | San Francisco, CA | Embedded/firmware, PCB/hardware, Test/validation |  | ITAR / export | Dec 18 |
 | Figure | [Embedded Software Engineering Intern \[Summer 2027\]](https://job-boards.greenhouse.io/figureai/jobs/4736969006) | San Jose, CA | Embedded/firmware | Jr+ |  | Dec 16 |
 | Figure | [Test Automation Intern \[Summer 2027\]](https://job-boards.greenhouse.io/figureai/jobs/4736958006) | San Jose, CA | Test/validation |  |  | Dec 16 |
 | Skydio | [Camera Systems Engineering Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52) | San Mateo, CA · Remote | Test/validation, Photonics/optics |  |  | Dec 15 |
