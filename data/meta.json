@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "last_run": "2026-12-25T17:45:55.788Z",
+  "last_run": "2026-12-26T16:51:28.760Z",
   "source": "live",
   "status": "ok",
   "boards": {
@@ -11,8 +11,8 @@
     "failed": 0,
     "failed_list": []
   },
-  "postings_seen": 17495,
-  "internships_seen": 548,
+  "postings_seen": 17491,
+  "internships_seen": 547,
   "hardware_internship_postings": 162,
   "counts": {
     "roles": 155,
@@ -22,7 +22,7 @@
     "jplus": 31,
     "unspecified": 120,
     "citizenship_free": 63,
-    "new_this_week": 4,
+    "new_this_week": 3,
     "remote": 5,
     "companies": 30,
     "by_discipline": {
