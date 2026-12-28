@@ -2,6 +2,13 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r1hciwvg16tceum",
+   "company": "Muon Space",
+   "title": "Harness Design Co-Op",
+   "first_seen": "2026-11-21",
+   "closed_on": "2026-12-28"
+  },
+  {
    "id": "r126hwe91u3eacf",
    "company": "Lightmatter",
    "title": "Photonics Layout Intern - Summer 2027",
@@ -1253,41 +1260,6 @@
    "title": "Embedded Software Engineering Intern (Summer 2027)",
    "first_seen": "2026-09-30",
    "closed_on": "2026-10-29"
-  },
-  {
-   "id": "r1amn91y1nqb40a",
-   "company": "Commonwealth Fusion Systems",
-   "title": "Intern - Micorwave Engineer - Summer 2027",
-   "first_seen": "2026-10-27",
-   "closed_on": "2026-10-28"
-  },
-  {
-   "id": "r0bph4nz12diwo9",
-   "company": "Ursa Major",
-   "title": "2027 Summer Embedded Flight Software Intern",
-   "first_seen": "2026-10-23",
-   "closed_on": "2026-10-28"
-  },
-  {
-   "id": "r0zib0f91kacqgl",
-   "company": "Ursa Major",
-   "title": "2027 Summer Avionics Electrical Engineer Intern",
-   "first_seen": "2026-10-20",
-   "closed_on": "2026-10-28"
-  },
-  {
-   "id": "r1dy8yad15bbws3",
-   "company": "Waymo",
-   "title": "2027 Summer Intern, BS/MS, Global Supply Management (GSM)",
-   "first_seen": "2026-09-24",
-   "closed_on": "2026-10-28"
-  },
-  {
-   "id": "r00jlzfp1qukfyl",
-   "company": "Zipline",
-   "title": "Flight Test Engineer Intern (Summer 2027)",
-   "first_seen": "2026-09-24",
-   "closed_on": "2026-10-28"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "last_run": "2026-12-27T17:22:51.189Z",
+  "last_run": "2026-12-28T21:29:59.719Z",
   "source": "live",
   "status": "ok",
   "boards": {
@@ -11,23 +11,23 @@
     "failed": 0,
     "failed_list": []
   },
-  "postings_seen": 17493,
-  "internships_seen": 547,
-  "hardware_internship_postings": 162,
+  "postings_seen": 17447,
+  "internships_seen": 539,
+  "hardware_internship_postings": 161,
   "counts": {
-    "roles": 155,
+    "roles": 154,
     "internships": 139,
-    "coops": 16,
+    "coops": 15,
     "fs": 4,
     "jplus": 31,
-    "unspecified": 120,
+    "unspecified": 119,
     "citizenship_free": 63,
     "new_this_week": 3,
     "remote": 5,
     "companies": 30,
     "by_discipline": {
       "test": 57,
-      "pcb": 42,
+      "pcb": 41,
       "embedded": 36,
       "controls": 29,
       "digital": 17,
@@ -45,6 +45,6 @@
     }
   },
   "new_since_last_run": 0,
-  "closed_since_last_run": 0,
+  "closed_since_last_run": 1,
   "carried_over_from_failed_boards": 0
 }
