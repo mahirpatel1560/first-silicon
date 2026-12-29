@@ -1,10 +1,10 @@
 # First Silicon: every hardware internship, labeled
 
-154 internships and co-ops at 30 companies — PCB, embedded, RF, test, silicon — tagged by class year, discipline and citizenship. Updated every morning from the companies' own job boards. Filter the list at **[firstsilicon.pages.dev](https://firstsilicon.pages.dev/?ref=github)**.
+155 internships and co-ops at 30 companies — PCB, embedded, RF, test, silicon — tagged by class year, discipline and citizenship. Updated every morning from the companies' own job boards. Filter the list at **[firstsilicon.pages.dev](https://firstsilicon.pages.dev/?ref=github)**.
 
-**Updated December 28, 2026** · 154 open roles · 3 new this week · 63 without citizenship or export flags
+**Updated December 29, 2026** · 155 open roles · 3 new this week · 63 without citizenship or export flags
 
-**Class year:** Only 4 postings say freshmen or sophomores can apply. 119 don't list a class year at all: apply to those unless the posting says juniors/seniors or a graduation date you can't meet.
+**Class year:** Only 4 postings say freshmen or sophomores can apply. 120 don't list a class year at all: apply to those unless the posting says juniors/seniors or a graduation date you can't meet.
 
 > Labels are generated automatically from posting text and can be wrong. Always read the full posting on the employer's site before applying. Closed roles are removed on the next daily run.
 
@@ -14,13 +14,14 @@
 - **Flags**: `US citizen`, `US person / PR`, `ITAR / export`, `Clearance`, `No visa sponsorship` are detected from the posting text. No flag does not guarantee there is no restriction.
 - **Posted**: the employer's publish date when the job board provides one, otherwise the date we first saw it `(seen)`. `new` = first seen in the last 7 days (and, when dated, posted in the last 14).
 
-## Open roles (154, newest first)
+## Open roles (155, newest first)
 
 | Company | Role | Location | Discipline | Class year | Flags | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| Commonwealth Fusion Systems | [Intern - Microwave Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77) | Devens, MA | RF/wireless, Photonics/optics |  | ITAR / export | Dec 29 · new |
 | Astranis | [Avionics Associate Engineer (Spring 2027)](https://job-boards.greenhouse.io/astranis/jobs/4680323006) | San Francisco | PCB/hardware |  | US person / PR, ITAR / export | Dec 22 · new |
 | Astranis | [Avionics Intern (Spring 2027)](https://job-boards.greenhouse.io/astranis/jobs/4706026006) | San Francisco | PCB/hardware |  | US person / PR, ITAR / export | Dec 22 · new |
-| Verkada | [Hardware Engineer (Summer Co-Op 2027)](https://job-boards.greenhouse.io/verkada/jobs/5331186007) | San Mateo, CA United States | PCB/hardware |  |  | Dec 21 · new |
+| Verkada | [Hardware Engineer (Summer Co-Op 2027)](https://job-boards.greenhouse.io/verkada/jobs/5331186007) | San Mateo, CA United States | PCB/hardware |  |  | Dec 21 |
 | Planet | [Intern, RF Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458221) | San Francisco, CA | RF/wireless, Test/validation |  | ITAR / export | Dec 18 |
 | Planet | [Intern, Electrical Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | San Francisco, CA | Embedded/firmware, PCB/hardware, Test/validation |  | ITAR / export | Dec 18 |
 | Figure | [Embedded Software Engineering Intern \[Summer 2027\]](https://job-boards.greenhouse.io/figureai/jobs/4736969006) | San Jose, CA | Embedded/firmware | Jr+ |  | Dec 16 |
@@ -135,7 +136,7 @@
 | Formlabs | [Electrical Engineering Intern (Summer 2027)](https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251) | Somerville, MA | Embedded/firmware, PCB/hardware |  |  | Sep 14 |
 | Formlabs | [Hardware R&D Engineering Intern (Summer 2027)](https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394) | Somerville, MA | PCB/hardware |  |  | Sep 14 |
 | Hermeus | [Avionics Electrical Engineering Intern - Summer 2027](https://jobs.lever.co/hermeus/b7babdb5-64ee-49ad-a193-918d6a31c462) | Atlanta, GA | PCB/hardware |  | US person / PR, ITAR / export | Sep 9 |
-| Rocket Lab | [Electrical Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) | Toronto, CAN; Pasadena, CA +1 more | Embedded/firmware, Test/validation, FPGA/RTL/ASIC, PCB/hardware |  | US person / PR, ITAR / export | Sep 9 |
+| Rocket Lab | [Electrical Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) | Toronto, CAN; Long Beach, CA +1 more | FPGA/RTL/ASIC, PCB/hardware, Embedded/firmware, Test/validation |  | US person / PR, ITAR / export | Sep 9 |
 | Saronic Technologies | [Electrical Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/c7779462-3c4c-44d9-8314-1be93a0e478a) | Austin, TX | Analog/mixed-signal, PCB/hardware, Controls/robotics |  | US person / PR, ITAR / export | Sep 9 |
 | Formlabs | [Hardware Reliability Intern (Summer 2027)](https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619) | Somerville, MA | Test/validation |  |  | Sep 8 |
 | Hermeus | [Flight Software & GNC Intern - Summer 2027](https://jobs.lever.co/hermeus/555263f6-c5ec-4489-ab07-1aea546b70e7) | Atlanta, GA | Embedded/firmware, Controls/robotics |  | US person / PR, ITAR / export | Sep 3 |
