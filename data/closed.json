@@ -2,6 +2,48 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r0h7bfp705j6lrh",
+   "company": "Hermeus",
+   "title": "Avionics Manufacturing Engineering Intern - Spring 2027",
+   "first_seen": "2026-12-11",
+   "closed_on": "2026-12-30"
+  },
+  {
+   "id": "r009aka000q8t96",
+   "company": "Muon Space",
+   "title": "Spacecraft Test Engineering Intern (Summer 2027)",
+   "first_seen": "2026-10-14",
+   "closed_on": "2026-12-30"
+  },
+  {
+   "id": "r0o2tvdf0sdtipz",
+   "company": "Hermeus",
+   "title": "Avionics Electrical Engineering Intern - Summer 2027",
+   "first_seen": "2026-11-05",
+   "closed_on": "2026-12-30"
+  },
+  {
+   "id": "r0rjjykm1anrv7k",
+   "company": "Hermeus",
+   "title": "Mission Systems Engineering Intern - Spring/Summer 2027",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-30"
+  },
+  {
+   "id": "r1xqgyr81pig402",
+   "company": "Hermeus",
+   "title": "Manufacturing Engineering Intern - Spring/Summer 2027",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-30"
+  },
+  {
+   "id": "r0qlecu70n41mc5",
+   "company": "Hermeus",
+   "title": "Subsystem Test Engineering Intern - Spring/Summer 2027",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-30"
+  },
+  {
    "id": "r1hciwvg16tceum",
    "company": "Muon Space",
    "title": "Harness Design Co-Op",
@@ -1239,13 +1281,6 @@
    "title": "Field Systems Engineer Intern (Spring 2027)",
    "first_seen": "2026-09-25",
    "closed_on": "2026-10-31"
-  },
-  {
-   "id": "r0th9dzz09th78j",
-   "company": "Muon Space",
-   "title": "Quality Engineering Intern (Summer 2027)",
-   "first_seen": "2026-10-03",
-   "closed_on": "2026-10-30"
   }
  ]
 }
