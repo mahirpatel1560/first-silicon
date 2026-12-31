@@ -2,6 +2,13 @@
  "schema": 1,
  "closed": [
   {
+   "id": "r1nqjp990f2cjx1",
+   "company": "Zipline",
+   "title": "Flight Test Engineer Intern (Spring 2027)",
+   "first_seen": "2026-09-24",
+   "closed_on": "2026-12-31"
+  },
+  {
    "id": "r0h7bfp705j6lrh",
    "company": "Hermeus",
    "title": "Avionics Manufacturing Engineering Intern - Spring 2027",
@@ -1267,20 +1274,6 @@
    "title": "PD Intern",
    "first_seen": "2026-09-24",
    "closed_on": "2026-11-02"
-  },
-  {
-   "id": "r0ao9kic0rpy11k",
-   "company": "Rocket Lab",
-   "title": "RF Engineering Intern Summer 2027",
-   "first_seen": "2026-09-24",
-   "closed_on": "2026-10-31"
-  },
-  {
-   "id": "r1fx9nyx0z6douz",
-   "company": "Zipline",
-   "title": "Field Systems Engineer Intern (Spring 2027)",
-   "first_seen": "2026-09-25",
-   "closed_on": "2026-10-31"
   }
  ]
 }
